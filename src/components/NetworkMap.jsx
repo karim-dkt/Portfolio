@@ -14,7 +14,7 @@ const WIDE = {
     { id: 'home', x: 740, y: 540, kind: 'home', label: 'Fès', sub: 'Master Cloud & IoT', code: 'NODE_01 · 34.03N 5.00W', dx: 28, dy: 34, anchor: 'start' },
     { id: 'lab', x: 890, y: 390, kind: 'done', label: 'Lab DNS & DNSSEC', sub: 'réalisé', code: 'NODE_02', dx: 0, dy: -50, anchor: 'middle' },
     { id: 'pt', x: 1050, y: 480, kind: 'progress', label: 'Réseau d’entreprise', sub: 'Packet Tracer · en cours', code: 'NODE_03', dx: 0, dy: 50, anchor: 'middle' },
-    { id: 'cyber', x: 1170, y: 330, kind: 'progress', label: 'Cisco CyberOps', sub: 'en préparation', code: 'NODE_04', dx: -28, dy: -20, anchor: 'end' },
+    { id: 'cyber', x: 1170, y: 330, kind: 'progress', label: 'Cisco Cybersécurité', sub: 'en cours', code: 'NODE_04', dx: -28, dy: -20, anchor: 'end' },
     { id: 'goal', x: 1318, y: 206, kind: 'goal', label: 'Stage · Côte d’Ivoire', sub: 'juillet – août 2027', code: 'NODE_05 · 7.54N 5.55W', dx: -30, dy: -78, anchor: 'end' },
     { id: 'koris', x: 900, y: 640, kind: 'done', label: 'Koris ERP', sub: 'Docker · Cloudflare', dx: 24, dy: 6, anchor: 'start' },
     { id: 'wari', x: 1170, y: 610, kind: 'done', label: 'Wari', sub: 'PWA · Supabase', dx: 24, dy: 6, anchor: 'start' },
@@ -31,7 +31,7 @@ const COMPACT = {
     { id: 'home', x: 70, y: 470, kind: 'home', label: 'Fès', sub: 'Master Cloud & IoT', code: 'NODE_01', dx: 30, dy: 6, anchor: 'start' },
     { id: 'lab', x: 130, y: 370, kind: 'done', label: 'Lab DNS & DNSSEC', sub: 'réalisé', dx: 28, dy: 6, anchor: 'start' },
     { id: 'pt', x: 90, y: 260, kind: 'progress', label: 'Réseau d’entreprise', sub: 'en cours', dx: 28, dy: 6, anchor: 'start' },
-    { id: 'cyber', x: 170, y: 170, kind: 'progress', label: 'Cisco CyberOps', sub: 'en préparation', dx: 28, dy: 6, anchor: 'start' },
+    { id: 'cyber', x: 170, y: 170, kind: 'progress', label: 'Cisco Cybersécurité', sub: 'en cours', dx: 28, dy: 6, anchor: 'start' },
     { id: 'goal', x: 120, y: 70, kind: 'goal', label: 'Stage · Côte d’Ivoire', sub: 'juillet – août 2027', code: 'NODE_05', dx: 34, dy: -8, anchor: 'start' },
   ],
   links: [],
@@ -72,7 +72,7 @@ function Map({ cfg, className, wide }) {
       preserveAspectRatio={wide ? 'xMaxYMid meet' : 'xMidYMid meet'}
       className={className}
       role="img"
-      aria-label="Carte du parcours : du Master à Fès, par le lab DNSSEC, le projet réseau d’entreprise et la certification CyberOps, jusqu’au stage en Côte d’Ivoire en juillet – août 2027."
+      aria-label="Carte du parcours : du Master à Fès, par le lab DNSSEC, le projet réseau d’entreprise et la formation Cisco en cybersécurité, jusqu’au stage en Côte d’Ivoire en juillet – août 2027."
     >
       <defs>
         <filter id={`${routeId}-glow`} x="-20%" y="-20%" width="140%" height="140%">

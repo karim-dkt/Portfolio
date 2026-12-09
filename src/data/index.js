@@ -235,19 +235,11 @@ export const projects = [
 
 export const certifications = [
   {
-    name: 'Cisco CyberOps Associate',
-    org: 'Cisco Networking Academy · Code 212',
-    status: 'En préparation',
-    period: '2027',
+    name: 'Introduction à la cybersécurité',
+    org: 'Cisco Networking Academy',
+    status: 'En cours',
+    period: '2026',
     description:
-      "Surveillance et analyse de la sécurité : sécurité des systèmes Linux et Windows, analyse du trafic et des journaux, détection et réponse aux incidents. Prépare l'examen Cisco 200-201.",
-  },
-  {
-    name: 'AWS Certified Cloud Practitioner',
-    org: 'Amazon Web Services',
-    status: 'Prévue',
-    period: '2028',
-    description:
-      "Fondamentaux du cloud AWS : calcul, stockage, réseau, sécurité et tarification. Prévue en fin de Master.",
+      "Les bases de la cybersécurité : menaces et attaques courantes, protection des données et des appareils, sécurité des réseaux et métiers du domaine. Formation sanctionnée par un badge Cisco.",
   },
 ]

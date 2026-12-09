@@ -4,7 +4,7 @@ import { education, certifications } from '../data'
 
 const STATUS = {
   Obtenue: { cls: 'bg-accent text-accent-ink', Icon: BadgeCheck },
-  'En préparation': { cls: 'bg-amber/10 text-amber', Icon: Clock },
+  'En cours': { cls: 'bg-amber/10 text-amber', Icon: Clock },
   Prévue: { cls: 'bg-surface text-fg-soft border border-line', Icon: CalendarClock },
 }
 
@@ -12,7 +12,7 @@ export default function Parcours() {
   return (
     <section id="parcours" className="py-20 sm:py-28 bg-bg">
       <div className="page">
-        <SectionTitle title="Parcours" cmd="history | grep formation" subtitle="Ma formation, et les certifications que je prépare à côté." />
+        <SectionTitle title="Parcours" cmd="history | grep formation" subtitle="Ma formation, et les formations que je suis à côté." />
         <div className="grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] gap-12 lg:gap-16">
           <div id="formation">
             <h3 className="text-[22px] font-extrabold text-fg mb-6">Formation</h3>
