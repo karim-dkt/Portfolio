@@ -1,7 +1,7 @@
 import { ArrowRight, Eye, Download } from 'lucide-react'
 import { WideMap, CompactMap, Contours, LegendKey } from './NetworkMap'
 
-const CV = '/Karim_Diakité_MST_CV.pdf'
+const CV = '/Karim_Diakité_CV.pdf'
 
 export default function Hero() {
   return (
