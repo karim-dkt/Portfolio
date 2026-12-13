@@ -68,7 +68,7 @@ function Links({ project, onDetails }) {
 
 function Featured({ project, onOpen, flip }) {
   return (
-    <article className="reveal glow-card grid lg:grid-cols-2 bg-card border border-line rounded-2xl overflow-hidden">
+    <article id={`projet-${project.id}`} className="reveal glow-card grid lg:grid-cols-2 bg-card border border-line rounded-2xl overflow-hidden">
       <div className={flip ? 'lg:order-2' : ''}>
         <Visual project={project} big />
       </div>

@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import emailjs from '@emailjs/browser'
-import { Send, Mail, MessageCircle, CheckCircle, XCircle, Loader, GraduationCap } from 'lucide-react'
+import { Send, Mail, MessageCircle, CheckCircle, XCircle, Loader, GraduationCap, Briefcase, ArrowUpRight } from 'lucide-react'
 import GithubIcon from './GithubIcon'
 import Logo from './Logo'
 
@@ -12,6 +12,10 @@ const CHANNELS = [
   { Icon: Mail, label: 'E-mail', value: 'thekardiak@gmail.com', href: 'mailto:thekardiak@gmail.com' },
   { Icon: GraduationCap, label: 'E-mail universitaire', value: 'karim.diakite@usmba.ac.ma', href: 'mailto:karim.diakite@usmba.ac.ma' },
 ]
+
+const FREELANCE_WA =
+  'https://wa.me/212657145808?text=' +
+  encodeURIComponent("Bonjour Karim, j'ai vu votre portfolio. J'aurais besoin d'une application de gestion pour mon activité.")
 
 const SOCIALS = [
   { label: 'GitHub', href: 'https://github.com/karim-dkt' },
@@ -74,6 +78,27 @@ export default function Contact() {
               </li>
             ))}
           </ul>
+
+          <aside className="mt-8 p-5 sm:p-6 rounded-2xl border border-amber/30 bg-amber/5" aria-labelledby="freelance-title">
+            <p className="inline-flex items-center gap-2 text-sm font-semibold text-amber mb-2">
+              <Briefcase size={16} /> Freelance
+            </p>
+            <h3 id="freelance-title" className="text-[19px] font-extrabold text-fg mb-2">
+              Vous avez besoin d’une application de gestion ?
+            </h3>
+            <p className="text-[15px] leading-relaxed text-fg-soft mb-4">
+              Stock, ventes, facturation : j’ai conçu et mis en production <strong className="text-fg">Koris ERP</strong>,
+              qui continue de fonctionner quand la connexion coupe. Je peux faire de même pour votre activité.
+            </p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[15px] font-semibold">
+              <a href={FREELANCE_WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-amber hover:text-fg rounded focus:outline-none focus-visible:ring-4 focus-visible:ring-amber/30">
+                <MessageCircle size={16} /> En parler sur WhatsApp
+              </a>
+              <a href="#projet-4" className="inline-flex items-center gap-1 text-fg-soft hover:text-fg rounded focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/30">
+                Voir le projet Koris ERP <ArrowUpRight size={16} />
+              </a>
+            </div>
+          </aside>
         </div>
 
         <div className="reveal" style={{ transitionDelay: '150ms' }}>
@@ -101,7 +126,7 @@ export default function Contact() {
               </div>
               <div>
                 <label htmlFor="f-subject" className="block text-sm text-fg-soft mb-1.5">Sujet</label>
-                <input id="f-subject" type="text" name="subject" required placeholder="Proposition de stage, question…" className={INPUT} />
+                <input id="f-subject" type="text" name="subject" required placeholder="Proposition de stage, projet freelance, question…" className={INPUT} />
               </div>
               <div>
                 <label htmlFor="f-msg" className="block text-sm text-fg-soft mb-1.5">Message</label>
