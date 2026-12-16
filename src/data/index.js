@@ -93,6 +93,30 @@ export const education = [
 
 export const projects = [
   {
+    id: 7,
+    featured: true,
+    title: "Lab réseau d'entreprise : DMZ, Web & Mail",
+    type: 'Projet académique — Lab réseau d’entreprise',
+    year: '2026',
+    badge: 'DMZ',
+    description:
+      "Réseau d'entreprise complet sur 7 VM Ubuntu Server : DNS dynamique sur le LAN, pare-feu Linux qui route et traduit les adresses entre le LAN, la DMZ et Internet, DNS public dans la DMZ avec délégation d'un sous-domaine, serveur web Apache2 et messagerie Postfix entre deux domaines.",
+    tech: ['Linux', 'BIND9', 'ISC DHCP', 'iptables', 'Apache2', 'Postfix', 'Netplan', 'VirtualBox'],
+    github: 'https://github.com/karim-dkt/lab-NetworkEntreprise',
+    demo: null,
+    video: null,
+    image: '/lab-entreprise.svg',
+    imageFit: 'contain',
+    highlights: [
+      'DNS dynamique : chaque poste qui reçoit un bail DHCP est inscrit automatiquement dans les zones directe et inverse (RFC 2136, DHCID)',
+      'Pare-feu iptables : routage entre LAN, DMZ et Internet, MASQUERADE pour la sortie, DNAT pour publier le DNS de la DMZ',
+      'DMZ : DNS public BIND9 avec délégation du sous-domaine du LAN ; chaîne de résolution LAN → DMZ → FAI vérifiée par capture',
+      'Apache2 : hôtes virtuels par nom, authentification Basic et Digest — le mot de passe Basic récupéré en clair avec tcpdump',
+      'Postfix : deux serveurs, un par domaine ; courrier routé par MX à travers le pare-feu et livré en Maildir',
+      'Dépannage : carte réseau virtuelle bloquée en émission, diagnostiquée avec tcpdump et ip -s link, résolue en passant à virtio-net',
+    ],
+  },
+  {
     id: 4,
     featured: true,
     title: 'Koris ERP',

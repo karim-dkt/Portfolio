@@ -207,7 +207,7 @@ export default function Projects() {
         <SectionTitle
           title="Projets"
           cmd="ls ~/projets"
-          subtitle="Un lab réseau sécurisé, un ERP SaaS en production, et les projets qui m’ont appris le métier."
+          subtitle="Deux labs réseau d’entreprise sous Linux, un ERP SaaS en production, et les projets qui m’ont appris le métier."
         />
         <div className="space-y-6 mb-6">
           {featured.map((p, i) => (
